@@ -1,0 +1,8 @@
+{
+  "name":"azure-order-integration-lab",
+  "private":true,
+  "main":"*.function.js",
+  "engines":{"node":">=20"},
+  "scripts":{"test":"node --test *.test.js","build":"node migrate.js","start":"func start"},
+  "dependencies":{"@azure/functions":"^4.5.0"}
+}

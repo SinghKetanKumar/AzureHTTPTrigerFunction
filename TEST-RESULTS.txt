@@ -1,0 +1,26 @@
+✔ reserve (2.388484ms)
+✔ release (0.302276ms)
+✔ reject unknown event (0.33245ms)
+✔ reject missing ID (0.371028ms)
+✔ filters input (2.4878ms)
+✔ reject { (0.48141ms)
+✔ reject null (0.134108ms)
+✔ reject {"id":"42","type":"invalid"} (0.31203ms)
+✔ reject {"id":" ","type":"created"} (0.255147ms)
+✔ order-routing preserves the definition and matches the checked-in target (15.571447ms)
+✔ dispatch-fanout preserves the definition and matches the checked-in target (31.328991ms)
+✔ rejects connector (84.437923ms)
+✔ rejects cycle (13.548787ms)
+✔ rejects missing action (1.598769ms)
+✔ rejects parameters (1.086443ms)
+✔ rejects other trigger (0.729897ms)
+✔ both independent outputs must finish before the fan-out response (4.364188ms)
+✔ build produces two workflow directories and a separate Standard host (33.90722ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 747.442271
