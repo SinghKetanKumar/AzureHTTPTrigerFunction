@@ -6,10 +6,12 @@ I turn business workflows into APIs, message contracts and operational decisions
 
 The projects below are independent engineering labs with synthetic data. Start with a business problem and follow the implementation through to its failure path.
 
-## Architecture review
+## Architecture review · 5 projects, 8 scenarios
 
 | Business problem | Implementation | Decision to review |
 |---|---|---|
+| Partners need fast, authorised regional shipping options | [APIM catalogue gateway](https://github.com/SinghKetanKumar/azure-apim-catalog-gateway) | Validate audience and role before cache lookup. Separate regions and tokens, then compare gateway and backend latency |
+| Checkout times out after a successful charge | [Transactional outbox recovery](https://github.com/SinghKetanKumar/transactional-outbox-recovery) | Replay with a stable provider key and compensate once if inventory is unavailable |
 | One source must reach several dispatch systems | [Service Bus router](https://github.com/SinghKetanKumar/azure-service-bus-dispatch-router) | Filter per destination, order per session and deduplicate per consumer |
 | A courier is falling behind during rollout | [Capacity model and recovery runbook](https://github.com/SinghKetanKumar/azure-service-bus-dispatch-router/blob/main/OPERATIONS.md) | Compare arrival and completion rates before scaling. Respect the partner ceiling |
 | An XML caller cannot wait ten minutes for logging | [APIM and asynchronous Logic Apps](https://github.com/SinghKetanKumar/azure-apim-logic-apps-async-audit) | Acknowledge acceptance separately from completion and reconcile failed writes |
@@ -34,7 +36,9 @@ The projects below are independent engineering labs with synthetic data. Start w
 | Operations | [9](https://github.com/SinghKetanKumar/azure-service-bus-dispatch-router/blob/main/OPERATIONS-TESTS.txt) | Runtime count selection, backlog calculations and release decisions |
 | APIM and background audit | [11](https://github.com/SinghKetanKumar/azure-apim-logic-apps-async-audit/blob/main/TEST-RESULTS.txt) | XML fixture, asynchronous simulation and package checks |
 | Partner lookup and transformation | [10](https://github.com/SinghKetanKumar/azure-apim-logic-apps-async-audit/blob/main/SECURITY-TESTS.txt) | Workflow structure, JSON contract and executed XSLT fixtures |
+| Catalogue gateway | [10](https://github.com/SinghKetanKumar/azure-apim-catalog-gateway/blob/main/TEST-RESULTS.txt) | Python Function requests, OpenAPI validation and policy structure |
+| Checkout recovery | [8](https://github.com/SinghKetanKumar/transactional-outbox-recovery/blob/main/TEST-RESULTS.txt) | Local SQLite simulation of concurrent retries, lost acknowledgements and refunds |
 
-**62 local checks.** Live cloud execution, network reachability, SAP connectivity and production throughput require a separate sandbox rehearsal.
+**80 local checks.** Live cloud execution, network reachability, SAP connectivity and production throughput require a separate sandbox rehearsal.
 
 [LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/) · [Microsoft integration reference fork](https://github.com/SinghKetanKumar/app-templates-integration-services)
