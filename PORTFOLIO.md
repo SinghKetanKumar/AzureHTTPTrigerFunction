@@ -4,6 +4,8 @@
 
 **Available immediately for Technical Lead and Senior Software Engineer roles** · [Contact me on LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/)
 
+**[WhatsApp-style chat and Instagram-style feeds](./Multi-Server-Design.md)** · [Run five two-server tests](./social_lab.py)
+
 [Explore two system designs](./System-Design.md) · [Download the interactive portfolio](./Engineering-Casebook.html?raw=true)
 
 What happens if a payment succeeds but the response gets lost? What if a phone receives message 43 before 42? The design studies walk through both failures, capacity estimates and recovery tests. Download the HTML file and open it locally to try five workflow demos with synthetic data.
