@@ -1,4 +1,12 @@
-# Ketankumar Singh | Azure Integration Engineering
+<img align="right" width="120" alt="Ketankumar Singh" src="https://github.com/SinghKetanKumar.png?size=240">
+
+# Ketankumar Singh | .NET & Azure Integration
+
+**Available immediately for Technical Lead and Senior Software Engineer roles** · [Contact me on LinkedIn](https://www.linkedin.com/in/ketankumar-singh-aa731a156/)
+
+[Explore two system designs](./System-Design.md) · [Download the interactive portfolio](./Engineering-Casebook.html?raw=true)
+
+What happens if a payment succeeds but the response gets lost? What if a phone receives message 43 before 42? The design studies walk through both failures, capacity estimates and recovery tests. Download the HTML file and open it locally to try five workflow demos with synthetic data.
 
 **Senior .NET engineer · Former Assistant Manager, Motilal Oswal · Mumbai**
 
